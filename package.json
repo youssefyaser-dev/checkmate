@@ -1,0 +1,1 @@
+{ "name": "checkmate", "version": "1.0.0", "description": "Chess in plain JavaScript: FEN, legal move generation with castling, en passant and promotion, perft tests, alpha-beta search and a playable board.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8797" }, "license": "MIT" }

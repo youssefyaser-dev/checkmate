@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Checkmate</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="brand"><span>♞</span>Checkmate</div><button id="theme" aria-label="Toggle theme">◐</button></header>
+<main><div class="boardwrap"><div id="board" class="board"></div><div id="files" class="files"></div></div>
+<aside><div class="card"><div id="state" class="state"></div><div id="meta" class="meta"></div></div>
+<div class="card"><h2>Engine</h2><label>Search depth <output id="do"></output><input id="depth" type="range" min="1" max="4" value="3"></label><div class="btns"><button id="new">New game</button><button id="undo">Take back</button></div></div>
+<div class="card"><h2>Moves</h2><div id="moves" class="moves"></div></div></aside></main>
+<script type="module" src="app.js"></script></body></html>
